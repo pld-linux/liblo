@@ -5,13 +5,12 @@
 Summary:	Open Sound Control library
 Summary(pl.UTF-8):	Biblioteka Open Sound Control
 Name:		liblo
-Version:	0.32
+Version:	0.36
 Release:	1
 License:	LGPL v2.1+
 Group:		Libraries
 Source0:	https://downloads.sourceforge.net/liblo/%{name}-%{version}.tar.gz
-# Source0-md5:	a93a7a9da084e6a0937bde6fc324a52a
-Patch0:		%{name}-strncpy.patch
+# Source0-md5:	bc160dfb3d114beba548e30da4db9317
 URL:		https://liblo.sourceforge.net/
 BuildRequires:	autoconf >= 2.69
 BuildRequires:	automake
@@ -66,7 +65,6 @@ Dokumentacja API biblioteki liblo.
 
 %prep
 %setup -q
-%patch -P0 -p1
 
 %build
 %{__libtoolize}
